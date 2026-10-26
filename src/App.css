@@ -8,4 +8,11 @@
     font-family: "Lobster", sans-serif;
     font-style: normal;
 }
-  
+
+.btn-color {
+    color: black;
+    box-shadow: none;
+    border: none;
+    background: #bbf451;
+
+}

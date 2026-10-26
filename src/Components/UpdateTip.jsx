@@ -59,15 +59,15 @@ const UpdateTip = () => {
   };
 
   return (
-    <div className="hero bg-base-100 min-h-screen  mt-10 p-15">
-      <div className="lg:w-5xl bg-lime-200 px-5 lg:px-15 py-12 rounded-lg">
+    <div className="hero bg-base-100 min-h-screen mt-10 p-15">
+      <div className="lg:w-5xl bg-lime-50 px-5 lg:px-15 py-12 rounded-2xl">
         <form onSubmit={handleUpdateTipForm}>
-          <div className="text-center">
+          <div className="text-center text-base-100">
             <h1 className="text-2xl md:text-4xl font-bold lobster-regular">
               Update Your Tips
             </h1>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-5">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-5 text-white">
             <fieldset className="fieldset bg-base-200 border-base-300 rounded-box border p-4">
               <label className="label">Title</label>
               <input
@@ -232,7 +232,7 @@ const UpdateTip = () => {
               />
             </fieldset>
           </div>
-          <input type="submit" className="btn w-full" value="Update Tip" />
+          <input type="submit" className="btn w-full btn-color" value="Update Tip" />
         
         </form>
       </div>

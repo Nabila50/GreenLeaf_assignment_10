@@ -19,7 +19,7 @@ const TipDetails = () => {
  
   return (
     <div className="bg-base-100 my-20 ">
-      <div className=" bg-lime-100 py-10 rounded-4xl">
+      <div className=" bg-lime-50 py-10 rounded-2xl text-base-100">
         <h1 className="lobster-regular text-4xl text-center font-bold pb-10">
           Gardener Profile and Tips
         </h1>
@@ -42,7 +42,7 @@ const TipDetails = () => {
             <p className="py-0.5 text-base "><span className="font-semibold">Availability:</span>  {gardenData.availability}</p>
             <p className="py-0.5 text-base "><span className="font-semibold">Email:</span>  {gardenData.email}</p>
             <p className="pb-5 text-base "><span className="font-semibold">Contact Number:</span>  {gardenData.phone}</p>
-            <button className="btn bg-lime-400 py-5 px-10 hover:bg-amber-700"><BiSolidLike size={20} /></button>
+            <button className="btn bg-lime-400 py-5 px-10 hover:bg-blue-300 border-none shadow-none"><BiSolidLike size={20} /></button>
           </div>
         </div>
       </div>

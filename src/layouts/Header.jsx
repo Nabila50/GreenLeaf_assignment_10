@@ -51,7 +51,7 @@ const Header = () => {
           text: "You won't be able to revert this!",
           icon: "warning",
           showCancelButton: true,
-          confirmButtonColor: "#3085d6",
+          confirmButtonColor: "#bbf451",
           cancelButtonColor: "#d33",
           confirmButtonText: "LogOut",
         }).then((result) => {
@@ -81,7 +81,7 @@ const Header = () => {
   return (
     <div
       className={`${
-        theme === "valentine" ? "bg-lime-200" : "bg-gray-900"
+        theme === "valentine" ? "bg-lime-50" : "bg-gray-300"
       } transition-colors`}
     >
       <div className="w-11/12 mx-auto grid grid-cols-9 md:grid-cols-12 py-3 justify-center">
@@ -116,7 +116,7 @@ const Header = () => {
 
                 <button
                   onClick={handleLogOut}
-                  className="btn bg-lime-500 text-black font-semibold mr-4"
+                  className="btn btn-color text-black font-semibold mr-4"
                 >
                   LogOut
                 </button>
@@ -125,13 +125,13 @@ const Header = () => {
               <div>
                 <Link
                   to="/auth/login"
-                  className="btn bg-lime-500 text-black font-semibold mr-4"
+                  className="btn btn-color text-black font-semibold mr-4"
                 >
                   Login
                 </Link>
                 <Link
                   to="/auth/signup"
-                  className="btn bg-lime-500 text-black font-semibold mr-4"
+                  className="btn btn-color text-black font-semibold mr-4"
                 >
                   SignUp
                 </Link>
@@ -139,7 +139,7 @@ const Header = () => {
             )}
           </div>
           <div className="mt-1">
-            <label className="toggle text-base-content">
+            <label className="toggle text-base-content bg-base-100">
               <input
                 type="checkbox"
                 value="synthwave"

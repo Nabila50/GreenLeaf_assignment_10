@@ -22,7 +22,7 @@ const Active = () => {
   }, []);
 
   return (
-    <div className="my-20 bg-lime-50 py-8 px-10 rounded-2xl ">
+    <div className="my-20 bg-yellow-50 py-8 px-10 rounded-2xl text-black">
       <h2 className="text-3xl font-bold text-center py-3 mb-4 lobster-regular">Featured Active Gardeners</h2>
        <div className="grid grid-cols-1 sm:grid-cols-2  gap-5 ">
           {users.map((user) => (
@@ -40,7 +40,7 @@ const Active = () => {
               <div className="card-body">
                 <div className="flex gap-5">
                   <h3 className="text-xl font-bold">{user.name}</h3>
-                  <div className="badge bg-lime-500 py-4 px-3 font-bold">{user.status}</div>
+                  <div className="badge bg-lime-500 py-4 px-3 font-bold border-none">{user.status}</div>
                 </div>
                 <p className="text-lg">
                   <strong>Age:</strong> {user.age}

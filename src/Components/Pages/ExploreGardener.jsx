@@ -11,7 +11,7 @@ const ExploreGardener = () => {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-20 bg-base-200">
       {gardeners.map((gardener) =>  (
-        <div  className="card card-side shadow-sm bg-lime-200 py-5 px-5  md:grid-cols-2">
+        <div  className="card card-side shadow-sm bg-lime-100 py-5 px-5  text-black md:grid-cols-2">
           <figure>
             <img className=" w-40 h-60 md:h-80 md:w-50 rounded-xl"
               src={gardener.photo}

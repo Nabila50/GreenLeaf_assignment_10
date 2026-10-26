@@ -48,7 +48,7 @@ const MyTips = () => {
   return (
     <div className="mb-20 ">
       <div className=" mt-8">
-        <div className="bg-lime-100 shadow-xl p-8  ">
+        <div className="bg-lime-50 shadow-xl p-8 rounded-2xl text-base-200">
           <div className="grid grid-cols-1 lg:flex items-center gap-5">
             <div className="overflow-x-auto">
               <table className="table  w-11/12 mx-auto">
@@ -66,7 +66,7 @@ const MyTips = () => {
                     <th>Update</th>
                   </tr>
                 </thead>
-                <tbody>
+                <tbody className="text-sm">
                   {allTips?.map((tip) => (
                     <tr key={tip._id}>
                       <td>
@@ -79,31 +79,31 @@ const MyTips = () => {
                               />
                             </div>
                           </div>
-                          <div className="font-bold text-lg">
+                          <div className="font-bold text-sm">
                               {tip.title}
                             </div>
                          
                         </div>
                       </td>
-                      <td className="text-lg">{tip.category}</td>
-                      <td className="text-lg">{tip.difficulty}</td>
-                      <td className="text-lg">{tip.availability}</td>
-                      <td className="text-lg">{tip.plant_type}</td>
-                      <td className="text-lg">{tip.email}</td>
+                      <td className="text-sm">{tip.category}</td>
+                      <td className="text-sm">{tip.availability}</td>
+                      <td className="text-sm">{tip.plant_type}</td>
+                      <td className="text-sm">{tip.difficulty}</td>
+                      <td className="text-sm">{tip.email}</td>
                       <th>
                         <Link to={`/tipDetails/${tip._id}`}>
-                          <FaRegEye className="text-2xl ml-5" />
+                          <FaRegEye className="text-2xl ml-5 text-blue-500" />
                         </Link>
                       </th>
                       <th>
                         <button onClick={() => handleDelete(tip._id)}>
-                          <RiDeleteBin5Fill className="text-2xl ml-5" />
+                          <RiDeleteBin5Fill className="text-2xl ml-5 text-red-500" />
                         </button>
                       </th>
                       <th>
                         <Link to={`/UpdateTip/info/${tip._id}`}>
                           {" "}
-                          <button className="btn bg-lime-500 text-black font-semibold px-4 py-2">
+                          <button className="btn bg-lime-500 text-black font-semibold px-4 py-2 shadow-none border-none">
                             Update
                           </button>
                         </Link>

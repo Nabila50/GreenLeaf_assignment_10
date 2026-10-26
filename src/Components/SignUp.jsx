@@ -68,10 +68,10 @@ const SignUp = () => {
   };
 
   return (
-    <div className="hero bg-base-100 min-h-screen mt-10 p-15">
-      <div className="  bg-lime-200 px-10 py-12 rounded-lg min-w-4xl ">
+    <div className="hero min-h-screen mt-10 p-15">
+      <div className="bg-lime-50 px-10 py-12 rounded-lg min-w-4xl">
         <div className="text-center">
-          <h1 className="text-4xl font-bold lobster-regular pb-5">
+          <h1 className="text-4xl font-bold lobster-regular pb-5 text-black">
             SignUp Here!
           </h1>
         </div>
@@ -172,10 +172,10 @@ const SignUp = () => {
               </fieldset>
             </div>
 
-            <button to="/" type="submit" className="btn btn-neutral mt-4">
+            <button to="/" type="submit" className="btn btn-color mt-4">
               SignUp
             </button>
-            <p className="text-center">
+            <p className="text-center text-black">
               Do you already have an account?{" "}
               <Link to="/auth/login" className="text-red-600 font-semibold und">
                 Login

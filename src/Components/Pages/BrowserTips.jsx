@@ -49,21 +49,21 @@ const BrowserTips = () => {
   };
 
   return (
-    <div className="my-12">
+    <div className="my-12 bg-amber-50 text-black p-10 rounded-2xl">
       <h2 className="text-3xl text-center font-bold mb-10">
         Total Users: {initialGarden.length}
       </h2>
 
       <div className="overflow-x-auto">
-        <table className="table-auto w-full min-w-full sm:horizontal ">
+        <table className="table w-full min-w-full sm:horizontal ">
           {/* head */}
           <thead>
-            <tr className="font-bold text-lg text-black   sm:col-span-7">
+            <tr className="font-bold mb-5 text-black sm:col-span-7">
               <th>Serial No</th>
               <th>
                 <div>
                   <div>Title</div>
-                  <div>(Name)</div>
+                  <div className="text-[10px]">(Name)</div>
                 </div>
               </th>
               <th>Category</th>
@@ -90,7 +90,7 @@ const BrowserTips = () => {
                     </div>
                     <div>
                       <div className="font-bold text-lg">{gardener.title}</div>
-                      <div className="opacity-50 text-lg">{gardener.name}</div>
+                      <div className="opacity-50 text-[12px]">{gardener.name}</div>
                     </div>
                   </div>
                 </td>

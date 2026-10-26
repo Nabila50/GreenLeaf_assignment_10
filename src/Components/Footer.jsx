@@ -4,7 +4,7 @@ import { Link } from "react-router";
 const Footer = () => {
   return (
     <div className="mb-[-24px]">
-      <footer className="footer sm:footer-horizontal bg-lime-200 text-base-content justify-between p-10">
+      <footer className="footer sm:footer-horizontal bg-lime-50 text-black justify-between p-10">
         <nav>
           <div className="grid grid-cols-1 lobster-regular">
             <a>

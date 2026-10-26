@@ -32,9 +32,9 @@ const ShareTips = () => {
   };
   return (
     <div className="hero bg-base-100 min-h-screen mt-10 p-15">
-      <div className="hero-content grid grid-cols-1 bg-lime-100 px-15 py-12 rounded-lg">
+      <div className="hero-content grid grid-cols-1 bg-lime-50 px-15 py-12 rounded-2xl">
         <form onSubmit={handleShare}>
-          <div className="text-center">
+          <div className="text-center text-base-100">
             <h1 className="text-4xl font-bold lobster-regular">
               Share Your Tips
             </h1>
@@ -199,7 +199,7 @@ const ShareTips = () => {
             </fieldset>
           </div>
 
-          <input type="submit" className="btn w-full" value="Submit Form" />
+          <input type="submit" className="btn btn-color w-full" value="Submit Form" />
          
         </form>
       </div>

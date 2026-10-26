@@ -44,15 +44,15 @@ const Login = () => {
   };
 
   return (
-    <div className="hero bg-base-100 min-h-screen mt-20">
-      <div className="hero-content grid grid-cols-1 bg-lime-200 px-10 py-12 rounded-lg">
+    <div className="hero bg-base-100 min-h-screen mt-20 text-black">
+      <div className="hero-content grid grid-cols-1 bg-lime-50 px-10 py-12 rounded-lg">
         <div className="text-center">
-          <h1 className="text-4xl font-bold">Login Your Account</h1>
+          <h1 className="text-4xl font-bold text-black">Login Your Account</h1>
         </div>
-        <div className="card bg-lime-100 w-96  shrink-0 shadow-2xl">
+        <div className="card bg-white w-96 shrink-0 shadow-2xl">
           <div className="card-body ">
             <form onSubmit={handleLogin} className="fieldset">
-              <label className="label">Email</label>
+              <label className="label text-black">Enter Your Email</label>
               <input
                 type="email"
                 name="email"
@@ -61,7 +61,7 @@ const Login = () => {
                 required
               />
 
-              <label className="label">Password</label>
+              <label className="label text-black">Password</label>
               <input
                 type="password"
                 name="password"
@@ -73,7 +73,7 @@ const Login = () => {
                 <a className="link link-hover">Forgot password?</a>
               </div>
 
-              <button type="submit" className="btn btn-neutral mt-4">
+              <button type="submit" className="btn btn-color shadow-none mt-4 ">
                 Login
               </button>
               <p>

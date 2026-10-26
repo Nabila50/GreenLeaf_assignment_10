@@ -18,6 +18,10 @@ import PrivateRoute from "./Provider/PrivateRoute.jsx";
 import TipDetails from "./Components/Pages/TipDetails.jsx";
 import UpdateTip from "./Components/UpdateTip.jsx";
 import ErrorPage from "./Components/ErrorPage.jsx";
+import 'aos/dist/aos.css';
+import Aos from "aos";
+
+Aos.init();
 
 const router = createBrowserRouter([
   {

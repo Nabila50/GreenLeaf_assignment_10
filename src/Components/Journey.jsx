@@ -2,12 +2,12 @@ import React from "react";
 
 const Journey = () => {
   return (
-    <div className="my-10 ">
+    <div className="my-10 text-black">
         <h1 className="text-3xl lobster-regular font-bold text-center py-10 rounded-2xl bg-lime-100">History Of Our Journey</h1>
-      <ul className="timeline timeline-vertical bg-lime-50 py-10">
+      <ul className="timeline timeline-vertical bg-lime-50 py-10 ">
         
         <li>
-          <div className="timeline-start timeline-box bg-lime-300 text-base">
+          <div className="timeline-start timeline-box bg-lime-200 text-base border-lime-200 shadow-none">
            <time className="italic">2000</time>
             <p>First owner was Gorge</p>
           </div>
@@ -29,7 +29,7 @@ const Journey = () => {
           <hr />
         </li>
         <li>
-          <div className="timeline-end timeline-box bg-lime-300 text-base">
+          <div className="timeline-end timeline-box bg-yellow-100 text-base border-lime-200">
            <time className="timeline-end italic">2007</time>
             <p>Become Multinational Company</p>
           </div>
@@ -51,7 +51,7 @@ const Journey = () => {
           <hr />
         </li>
         <li>
-          <div className="timeline-start timeline-box bg-lime-300 text-base">
+          <div className="timeline-start timeline-box bg-lime-200 text-base border-lime-200">
            <time className="italic">2015</time>
             <p>Got Award From UNESCO</p>
           </div>
@@ -73,7 +73,7 @@ const Journey = () => {
           <hr />
         </li>
         <li>
-          <div className="timeline-end timeline-box bg-lime-300 text-base">
+          <div className="timeline-end timeline-box bg-yellow-100 text-base border-lime-200">
            <time className="italic">2018</time>
             <p>Got Award From USA</p>
           </div>
@@ -95,7 +95,7 @@ const Journey = () => {
           <hr />
         </li>
         <li>
-          <div className="timeline-start timeline-box bg-lime-300 text-base">
+          <div className="timeline-start timeline-box bg-lime-200 text-base border-lime-200">
            <time className="italic">2019</time>
             <p>Got Best Company Award</p>
           </div>
@@ -117,7 +117,7 @@ const Journey = () => {
           <hr />
         </li>
         <li>
-          <div className="timeline-end timeline-box bg-lime-300 text-base">
+          <div className="timeline-end timeline-box bg-yellow-100 text-base border-lime-200">
            <time className="italic">2021</time>
             <p>Open 13 new branches</p>
           </div>
@@ -139,7 +139,7 @@ const Journey = () => {
           <hr />
         </li>
         <li>
-          <div className="timeline-start timeline-box bg-lime-300 text-base">
+          <div className="timeline-start timeline-box bg-lime-200 text-base border-lime-200">
            <time className="italic">2024</time>
             <p>Got Award from European Union</p>
           </div>

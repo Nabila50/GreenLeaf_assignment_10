@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import Swal from "sweetalert2";
+import AOS from 'aos';
 
 const TradingTips = () => {
   const [tips, setTips] = useState([]);
@@ -18,8 +19,8 @@ const TradingTips = () => {
 
   
   return (
-    <div className="my-10 ">
-      <ul className="list bg-lime-100 rounded-box shadow-md">
+    <div className="my-10">
+      <ul className="list bg-yellow-100 rounded-box shadow-md text-black" data-aos="zoom-in">
         <li className="p-4 pb-2 text-3xl font-bold text-center my-5 lobster-regular tracking-wide">
           Top Trading Tips
         </li>
